@@ -15,6 +15,8 @@
 - **Text:** a main line and a smaller line below it
 - **Startup sound:** any audio file your system can read, trimmed to 10 seconds or less
 
+Download the build executable [here](https://github.com/AldersTech/K2-Boot-Screen-Creator/releases)
+
 ## Before you start
 
 You need:
